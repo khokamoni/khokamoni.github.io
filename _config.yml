@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Screenshot 2026-02-28 034501.png"
   name             : "Khoka Moni"
   pronouns         : He # example: "she/her"  
   bio              : "Short biography for the left-hand sidebar"
