@@ -13,3 +13,5 @@ main:
     url: /cv/
   - title: Guide
     url: /markdown/
+  - title: New Link
+    url: /new
