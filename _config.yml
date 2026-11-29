@@ -25,12 +25,12 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Khoka Moni"
-  pronouns         : # example: "she/her"  
+  pronouns         : He # example: "she/her"  
   bio              : "Short biography for the left-hand sidebar"
   location         : "Earth"
-  employer         : "Red Brick University"
+  employer         : "Mymensingh Engineering College"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "khoka_moni@hotmail.com" 
 
   # Academic websites
   academia         : # URL
